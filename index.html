@@ -580,6 +580,7 @@ h2{display:inline-block;font-size:1.55rem;font-weight:800;line-height:1.25;lette
   WORKS.forEach(function(w){ for(var i=0;i<w.fields.length;i++){ for(var j=i+1;j<w.fields.length;j++){ var k=[w.fields[i],w.fields[j]].sort().join('|'); pair[k]=(pair[k]||0)+1; } } });
   Object.keys(pair).forEach(function(k){ var q=k.split('|'); links.push({a:byId[q[0]],b:byId[q[1]],dashed:false,w:Math.min(4.5,1.6+0.9*pair[k])}); });
   ['health','social','edu'].forEach(function(d){ links.push({a:byId.agents,b:byId[d],dashed:true,w:2.2}); });
+  ['agents','alignment'].forEach(function(d){ links.push({a:byId.rsi,b:byId[d],dashed:false,w:2.4}); });
 
   var W=0,H=0,sel=null,hover=null,pinned=null,vp=null,raf=0;
   var view={k:1,x:0,y:0};
