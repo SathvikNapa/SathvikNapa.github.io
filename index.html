@@ -12,7 +12,7 @@
 <style>
 /* Layout: one 784px column like a researcher homepage. Photo and links on top, a sticky section menu, plain sections divided by rules, and a two-sided resume rail. */
 :root{
-  --bg:#ffffff; --fg:#10264d; --head:#08183a; --muted:#4a5f86; --line:#c4dcee; --accent:#0058b3; --pop:#ed8000; --hl:#f1fc7c; --chip:#ffffff; --card:#e0f2fc; --shadow:0 1px 2px rgba(8,24,58,.12),0 3px 10px -3px rgba(8,24,58,.16);
+  --bg:#ffffff; --fg:#10264d; --head:#08183a; --muted:#4a5f86; --line:#c4dcee; --accent:#0058b3; --pop:#ed8000; --hl:#f1fc7c; --chip:#ffffff; --card:#e0f2fc; --gcard:#f3f4f6; --gline:#dcdfe5; --shadow:0 1px 2px rgba(8,24,58,.12),0 3px 10px -3px rgba(8,24,58,.16);
   --stops:#013183,#0061bf 20%,#55c0e8 42%,#f7ce5f 70%,#ed8000;
   --glow:none;
   --wash:linear-gradient(180deg,rgba(120,130,150,.07) 0%,rgba(120,130,150,.02) 55%,rgba(120,130,150,.06) 100%);
@@ -23,7 +23,7 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#061633; --fg:#e6eefc; --head:#f7fbff; --muted:#a9bde0; --line:#1d4585; --accent:#f7ce5f; --hl:#0f4aa0; --chip:#0b2a5e; --card:#0b2a5e; --shadow:none;
+    --bg:#061633; --fg:#e6eefc; --head:#f7fbff; --muted:#a9bde0; --line:#1d4585; --accent:#f7ce5f; --hl:#0f4aa0; --chip:#0b2a5e; --card:#0b2a5e; --gcard:#0b1b38; --gline:#1e3358; --shadow:none;
     --stops:#55c0e8,#0061bf 24%,#b7e3f7 44%,#f7ce5f 70%,#ed8000;
     --glow:none;
     --wash:linear-gradient(180deg,rgba(170,185,215,.05) 0%,rgba(170,185,215,.01) 55%,rgba(170,185,215,.04) 100%);
@@ -33,7 +33,7 @@
   }
 }
 :root[data-theme="dark"]{
-  --bg:#061633; --fg:#e6eefc; --head:#f7fbff; --muted:#a9bde0; --line:#1d4585; --accent:#f7ce5f; --hl:#0f4aa0; --chip:#0b2a5e; --card:#0b2a5e; --shadow:none;
+  --bg:#061633; --fg:#e6eefc; --head:#f7fbff; --muted:#a9bde0; --line:#1d4585; --accent:#f7ce5f; --hl:#0f4aa0; --chip:#0b2a5e; --card:#0b2a5e; --gcard:#0b1b38; --gline:#1e3358; --shadow:none;
   --stops:#55c0e8,#0061bf 24%,#b7e3f7 44%,#f7ce5f 70%,#ed8000;
   --glow:none;
     --wash:linear-gradient(180deg,rgba(170,185,215,.05) 0%,rgba(170,185,215,.01) 55%,rgba(170,185,215,.04) 100%);
@@ -98,6 +98,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .netpanel .note{margin-top:.3rem;color:var(--muted);font-size:.9rem}
 .netpanel .pl{display:grid;gap:.45rem;margin-top:.7rem;font-size:.95rem}
 .netpanel .lk{margin-left:.5rem}
+.net{--card:var(--gcard);--line:var(--gline)}
 
 /* header */
 .head{padding-block:clamp(28px,5vw,56px) clamp(24px,4vw,40px)}
